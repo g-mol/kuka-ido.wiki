@@ -23,4 +23,4 @@ Throughout the guide, we will cover the following key topics:
 
 Let's get started with setting up the ROS2 environment!
 
-Please continue with the next guide: [[2. Getting Started]]
+Please continue with the next guide: [[1. Getting Started]]
