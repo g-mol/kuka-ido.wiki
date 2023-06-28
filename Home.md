@@ -19,7 +19,7 @@ Throughout the guide, we will cover the following key topics:
 - Understanding ROS2 nodes, topics, and messages
 - Establishing serial communication between Arduino and ROS2
 - Integrating joystick input with ROS2
-- Testing and troubleshooting the complete system
+- Inspecting data from the Arduino using the ROS system.
 
 Let's get started with setting up the ROS2 environment!
 
